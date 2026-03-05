@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.new{
+    width: 50px;
+}
+.nigg{
+    display: flex;
+    flex-direction: row;
+    padding: 10px 5px;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+}
+.uwaimo>a{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+    margin: 4px;
+    text-transform: uppercase;
+    margin: 20px;
+}
+.pub>a{
+    color: aliceblue;
+    background-color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 30px;
+    transition: 0.5s;
+}
+.pub{
+  margin: 30px;
+}
+div.pub:hover{
+    color: aliceblue;
+    background-color: blue;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.domain{
+    background: url(./0b70f794033b55f625dcb51c3f2cad36.jpg);
+    width: 100%;
+    height: 80vh;
+     background-size: cover;
+    background-repeat: no-repeat;
+}
+.point{
+    padding: 40px;
+   
+}
+.lop{
+}
+.first{
+    background: #d22727;
+    width: 500px ;
+    height: 200px;
+    border-radius: 10px;
+}
+.two{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   margin: 5px 10px;
+   margin: 10px 10px;
+}
+.second{
+    background: #000;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 10px 10px;
+}
+.third{
+     background: #0714cf;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 10px 10px;
+}
+nav{
+    background: #0cceff;
+    height: 10vh;
+    width: 100vw;
+}
